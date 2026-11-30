@@ -31,8 +31,8 @@
 const SHARE_MODE    = !!window.SHARE_MODE;   // set by share.js — a visitor's link, never a student's
 const WARM_UP_OPEN  = true;    // Step 1 · Warm-Up — watch, step by step, then easier questions
 const PRACTICE_OPEN = true;    // Step 2 · Practice — the hints read themselves aloud
-const TEST_A_OPEN   = false;   // Step 3 · Test Form A — one try (a retake needs the Teacher PIN) — opens on his word
-const TEST_B_OPEN   = false;   // Step 4 · Test Form B — one try (a retake needs the Teacher PIN) — opens on his word
+const TEST_A_OPEN   = true;    // Step 3 · Test Form A — one try (a retake needs the Teacher PIN) — OPEN 11/30 (his "unlock the test", IAB window 11/24–12/4)
+const TEST_B_OPEN   = true;    // Step 4 · Test Form B — one try (a retake needs the Teacher PIN) — OPEN 11/30 (his "unlock the test")
 // THE GATES (70% = PASS_PCT; the best try counts):
 //   Warm-Up, Practice   as many times as they like
 //   Practice     opens after a Warm-Up with 70% or better; a student who already passed the Practice keeps it open
