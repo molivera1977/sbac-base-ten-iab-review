@@ -2152,7 +2152,8 @@ function boot() {
     const shift = [...$('help').querySelectorAll('dt')].find(e => e.textContent.startsWith('Shift'));
     for (const e of [$('help').querySelector('.help-cols > :last-child'), $('help').querySelector('h3'), shift, shift.nextElementSibling]) e.hidden = true;
   }
-  $('coverMeta').textContent = translate(film ? 'aboutMinutesFilm' : 'aboutMinutes', { n: num(CHAPTER.minutes) });
+  // local patch 12/10 (base-ten-iab-videos): "About 1 minute", not "About 1 minutes" — keep if engine.py re-syncs
+  $('coverMeta').textContent = translate(film ? 'aboutMinutesFilm' : 'aboutMinutes', { n: num(CHAPTER.minutes) }).replace(/\b1 minutes\b/, '1 minute');
   buildSegs();
   const qs = new URLSearchParams(location.search);
   if (qs.has('lengths')) {   // each beat's voice against its length on screen: a tween or a run past the voice lengthens it
