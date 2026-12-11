@@ -29,6 +29,10 @@
 // Each part opens on its own. false = students locked out of that part;
 // Teacher Access still works. Set true to open.
 const SHARE_MODE    = !!window.SHARE_MODE;   // set by share.js — a visitor's link, never a student's
+// A refresh opens at the top of the page (Marcos 12/10, a picture of a refreshed cover cut off at the top: "when i refresh,
+// why is it starting there … im referring to the spot on the page"; 12/11 "Yes, all 38"). Chrome otherwise puts a
+// refreshed page back near where it was scrolled.
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 const WARM_UP_OPEN  = true;    // Step 1 · Warm-Up — watch, step by step, then easier questions
 const PRACTICE_OPEN = true;    // Step 2 · Practice — the hints read themselves aloud
 const TEST_A_OPEN   = true;    // Step 3 · Test Form A — one try (a retake needs the Teacher PIN) — OPEN 11/30 (his "unlock the test", IAB window 11/24–12/4)
